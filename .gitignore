@@ -1,0 +1,10 @@
+# Rust build output
+/target/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
